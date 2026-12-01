@@ -32,6 +32,8 @@ flowchart TD
 
 ## 2. Fluxo de autenticação
 
+> Os fluxos de autenticação apresentados nesta seção são preliminares e representam a proposta inicial do aplicativo. A sequência definitiva de cadastro, login, recuperação de senha e identificação do usuário será revisada pela equipe em 2027.
+
 ### 2.1. Login
 
 O usuário deverá selecionar seu perfil e informar suas credenciais de acesso.

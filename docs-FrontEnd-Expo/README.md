@@ -16,7 +16,7 @@ O aplicativo tem como objetivo facilitar a consulta de informações acadêmicas
 Os dados acadêmicos oficiais são provenientes do [GINI](https://github.com/PI-AMS-2025-2026/backend-java) 
 , sistema externo responsável pela elaboração e manutenção dos horários acadêmicos da instituição.
 
-## Funcionalidades
+## Funcionalidades previstas
 
 - Cadastro e acesso de alunos e professores;
 - Consulta da grade horária individual;
@@ -27,6 +27,8 @@ Os dados acadêmicos oficiais são provenientes do [GINI](https://github.com/PI-
 - Consulta de salas e laboratórios;
 - Visualização de detalhes técnicos da infraestrutura;
 - Alternância entre os temas claro e escuro.
+
+> Os fluxos definitivos de cadastro, autenticação e recuperação de senha estão pendentes de definição pela equipe, com revisão prevista para 2027.
 
 ## Protótipo
 
@@ -76,7 +78,7 @@ Apresenta as funcionalidades, características de qualidade e condições de ace
 
 Apresenta as interfaces desenvolvidas no Figma e os fluxos de navegação do aplicativo.
 
-- [Protótipo Mobile](./04%20-%20Protótipo/prototipo-mobile.md)
+- [Protótipo Mobile](./04%20-%20Protótipo/prototipo.md)
 - [Fluxos de tela](./04%20-%20Protótipo/fluxos-de-tela.md)
 
 ### 05 — Arquitetura
@@ -84,27 +86,25 @@ Apresenta as interfaces desenvolvidas no Figma e os fluxos de navegação do apl
 Apresenta a organização técnica do frontend, seus componentes e dependências.
 
 - [Arquitetura geral](./05%20-%20Arquitetura/arquitetura-geral.md)
-- [Diagrama de contexto](./05%20-%20Arquitetura/diagrama-de-contexto.md)
-- [Diagrama de componentes](./05%20-%20Arquitetura/diagrama-de-componentes.md)
-
-
+- [Diagrama de contexto](./05%20-%20Arquitetura/diagrama-contexto.md)
+- [Diagrama de componentes](./05%20-%20Arquitetura/diagrama-componentes.md)
 
 ### 06 — API
 
 Apresenta a comunicação do aplicativo com a API e os mecanismos de integração.
 
-- [Integração com a API](./07%20-%20API/integracao-com-api.md)
-- [Endpoints consumidos](./07%20-%20API/endpoints-consumidos.md)
-- [Tratamento de erros](./07%20-%20API/tratamento-de-erros.md)
+- [Integração com a API](./06%20-%20API/integração.md)
+- [Endpoints consumidos](./06%20-%20API/endpoints-consumidos.md)
+- [Tratamento de erros](./06%20-%20API/tratamento-de-dados.md)
 
 ### 07 — Planejamento
 
 Apresenta a organização das atividades, entregas e critérios de qualidade da equipe Mobile.
 
-- [Backlog](./08%20-%20Planejamento/backlog.md)
-- [Roadmap](./08%20-%20Planejamento/roadmap.md)
-- [Definição de pronto](./08%20-%20Planejamento/definicao-de-pronto.md)
-- [Critérios de entrega](./08%20-%20Planejamento/criterios-de-entrega.md)
+- [Backlog](./07%20-%20Planejamento/backlog.md)
+- [Roadmap](./07%20-%20Planejamento/roadmap.md)
+- [Definição de pronto](./07%20-%20Planejamento/definicao-de-pronto.md)
+- [Critérios de entrega](./07%20-%20Planejamento/criterios-de-entrega.md)
 
 ---
 

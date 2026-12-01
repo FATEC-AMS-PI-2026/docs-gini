@@ -82,8 +82,9 @@ E-mails que não atendam às condições estabelecidas não deverão ser aceitos
 
 ### Situação
 
-Ativa.
+Pendente de validação.
 
+A regra representa uma definição preliminar e deverá ser revisada após a definição do fluxo de cadastro e autenticação, prevista para 2027.
 ---
 
 ## RN03 — Unicidade do e-mail cadastrado

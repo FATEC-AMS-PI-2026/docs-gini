@@ -18,6 +18,8 @@ Os dois sistemas possuem responsabilidades distintas e complementares.
 - Recuperação de senha;
 - Identificação dos perfis de usuário.
 
+> **Observação:** As funcionalidades de cadastro, autenticação e recuperação de senha fazem parte do escopo previsto do aplicativo. Entretanto, seus fluxos, mecanismos de autenticação e regras específicas serão definidos e validados pela equipe durante o próximo período letivo, em 2027.
+
 ### Consulta de horários acadêmicos
 
 - Visualização da grade horária individual;

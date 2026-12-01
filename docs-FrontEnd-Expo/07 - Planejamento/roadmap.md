@@ -17,7 +17,11 @@ flowchart TD
     E --> F[Personalização e evolução das funcionalidades]
     F --> G[Revisão e compatibilidade]
     G --> H[Documentação e entrega]
+    H -.-> I[2027 - Definição e integração da autenticação]
 ```
+
+A definição e a integração definitiva da autenticação estão previstas para 2027 e não fazem parte das entregas obrigatórias do período letivo atual.
+
 
 ## 3. Etapas de desenvolvimento
 
@@ -65,6 +69,11 @@ flowchart TD
 | [#51](https://github.com/FATEC-AMS-PI-2026/docs-gini/issues/51) | Cadastro |
 | [#52](https://github.com/FATEC-AMS-PI-2026/docs-gini/issues/52) | Escolha de curso |
 | [#54](https://github.com/FATEC-AMS-PI-2026/docs-gini/issues/54) | Escolha de período |
+
+
+As interfaces de login, cadastro e seleção de perfil representam a proposta inicial de acesso ao aplicativo.
+
+O fluxo definitivo de autenticação será definido em 2027, podendo resultar em alterações nas interfaces e nos requisitos relacionados.
 
 ---
 

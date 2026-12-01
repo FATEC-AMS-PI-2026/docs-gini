@@ -75,17 +75,16 @@ A documentação deverá contemplar os seguintes conteúdos:
 | Seção | Conteúdo |
 | --- | --- |
 | Visão geral | Problema, objetivos, escopo e personas. |
-| Regras de negócio | Regras, perfis e permissões. |
+| Regras de negócio | Regras, perfis de usuário e permissões. |
 | Requisitos | Requisitos funcionais, não funcionais, casos de uso e critérios de aceitação. |
-| Protótipo | Telas e fluxos de navegação. |
-| Arquitetura | Organização do frontend, diagramas e estrutura do projeto. |
-| Modelo de dados | Tipos, estruturas utilizadas e armazenamento local. |
-| API | Integração, endpoints consumidos, autenticação e tratamento de erros. |
+| Protótipo | Interfaces e fluxos de navegação. |
+| Arquitetura | Organização do frontend, diagrama de contexto e diagrama de componentes. |
+| API | Integração, endpoints consumidos e tratamento de dados e erros. |
 | Planejamento | Backlog, roadmap, definição de pronto e critérios de entrega. |
 
 Os documentos deverão manter coerência entre si e com o código-fonte analisado.
 
-A documentação interna do backend e a modelagem física do banco de dados não fazem parte da entrega do frontend Mobile.
+A documentação interna do backend e a modelagem do banco de dados não fazem parte da entrega do frontend Mobile.
 
 ## 8. Demonstração do aplicativo
 

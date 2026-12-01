@@ -52,6 +52,12 @@ Essencial.
 - Não poderá existir outra conta vinculada ao mesmo e-mail;
 - O usuário deverá ser informado sobre o resultado do cadastro.
 
+
+### Situação
+
+Pendente de refinamento.
+
+A funcionalidade permanece prevista no escopo do projeto. Entretanto, seus fluxos, dados obrigatórios, mecanismos de validação e integração serão definidos pela equipe em 2027.
 ---
 
 ## RF02 — Cadastro de professor
@@ -91,6 +97,11 @@ Essencial.
 - Não poderá existir outra conta vinculada ao mesmo e-mail;
 - O usuário deverá ser informado sobre o resultado do cadastro.
 
+### Situação
+
+Pendente de refinamento.
+
+A funcionalidade permanece prevista no escopo do projeto. Entretanto, seus fluxos, dados obrigatórios, mecanismos de validação e integração serão definidos pela equipe em 2027.
 ---
 
 ## RF03 — Autenticação
@@ -130,6 +141,11 @@ Essencial.
 - O perfil associado à conta deverá ser identificado;
 - O usuário deverá acessar somente as funcionalidades autorizadas para seu perfil.
 
+### Situação
+
+Pendente de refinamento.
+
+A funcionalidade permanece prevista no escopo do projeto. Entretanto, seus fluxos, dados obrigatórios, mecanismos de validação e integração serão definidos pela equipe em 2027.
 ---
 
 ## RF04 — Recuperação de senha
@@ -168,6 +184,11 @@ Ainda não possui caso de uso específico.
 - A redefinição deverá ocorrer de maneira segura;
 - Após a conclusão, o usuário deverá conseguir acessar sua conta utilizando a nova senha.
 
+### Situação
+
+Pendente de refinamento.
+
+A funcionalidade permanece prevista no escopo do projeto. Entretanto, seus fluxos, dados obrigatórios, mecanismos de validação e integração serão definidos pela equipe em 2027.
 ---
 
 ## RF05 — Visualização de horário individual
@@ -474,13 +495,3 @@ Não possui regra de negócio específica.
 - As telas e os componentes deverão respeitar a paleta de cores do tema selecionado;
 - A alteração deverá preservar a consistência visual da aplicação.
 
----
-
-## Referências
-
-- Documento de Visão do Projeto Integrador;
-- Documento de Regras de Negócio;
-- Documento de Perfis de Usuário;
-- Documento de Permissões;
-- Diagrama de Casos de Uso;
-- Narrativas de Casos de Uso — UC01 a UC10.

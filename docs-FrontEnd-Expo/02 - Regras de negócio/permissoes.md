@@ -107,6 +107,14 @@ As restrições não deverão depender exclusivamente da ocultação de elemento
 
 Usuários não autenticados ou sem a permissão necessária não deverão acessar funcionalidades restritas.
 
+### Situação da implementação
+
+As permissões apresentadas neste documento representam as regras de acesso previstas para os perfis Aluno e Professor.
+
+O mecanismo definitivo de autenticação, identificação do usuário e validação das permissões será definido posteriormente pela equipe.
+
+Atualmente, o frontend utiliza a identificação local do perfil, não constituindo um mecanismo seguro de autenticação e autorização pelo servidor.
+
 ## 5. Regras de negócio relacionadas
 
 | Identificador | Regra de negócio |

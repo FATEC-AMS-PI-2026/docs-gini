@@ -71,6 +71,7 @@ A tela de login também disponibiliza uma opção para recuperação de senha.
 
 **Casos de uso relacionados:** UC01 e UC02.
 
+> As interfaces de cadastro, login e recuperação de senha representam a proposta visual inicial do aplicativo. Essas interfaces poderão sofrer alterações após a definição do fluxo definitivo de autenticação em 2027.
 ---
 
 ## 4. Identificação acadêmica do aluno

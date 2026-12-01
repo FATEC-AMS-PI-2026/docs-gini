@@ -40,6 +40,15 @@ O diagrama apresenta as funcionalidades do aplicativo, os atores envolvidos e os
 | UC09 | Verificar Conflitos de Horário | Aluno | RF06 |
 | UC10 | Visualizar Detalhes Técnicos da Infraestrutura | Professor | RF08 |
 
+
+### Observação sobre os casos de uso de acesso
+
+Os casos de uso UC01 — Realizar Cadastro e UC02 — Realizar Login representam a proposta inicial de acesso ao aplicativo.
+
+Esses casos de uso, assim como suas respectivas narrativas, deverão ser revisados após a definição do fluxo definitivo de autenticação, prevista para 2027.
+
+Os demais casos de uso permanecem como referência para as funcionalidades acadêmicas do aplicativo.
+
 ## 4. Descrição dos casos de uso
 
 ### UC01 — Realizar Cadastro com E-mail Institucional

@@ -223,10 +223,3 @@ Essencial.
 | RNF08 | Acessibilidade | Desejável |
 | RNF09 | Padronização visual | Importante |
 | RNF10 | Sincronização e atualização | Essencial |
-
-## Referências
-
-- Documento de Visão do Projeto Integrador — Seção 11.2;
-- Documento de Regras de Negócio;
-- Lei nº 13.709/2018 — Lei Geral de Proteção de Dados;
-- Web Content Accessibility Guidelines (WCAG) 2.1.

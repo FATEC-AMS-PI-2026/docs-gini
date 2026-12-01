@@ -26,6 +26,12 @@ O ator Usuário não constitui um perfil de acesso independente.
 
 ---
 
+## Observação sobre os dados cadastrais
+
+Os dados cadastrais apresentados neste documento representam a proposta inicial do projeto.
+
+A definição dos campos obrigatórios, do processo de cadastro e dos mecanismos de identificação dos usuários será revisada após a definição do fluxo de autenticação, prevista para 2027.
+
 ## 1. Aluno
 
 ### Descrição

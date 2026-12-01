@@ -14,6 +14,15 @@ Os cenários utilizam a estrutura BDD (Behavior-Driven Development):
 - E: condição ou ação complementar.
 
 ---
+## Observação sobre os critérios de autenticação
+
+Os critérios de aceitação associados aos requisitos RF01, RF02, RF03 e RF04 representam cenários preliminares de cadastro, autenticação e recuperação de senha.
+
+Esses critérios estão sujeitos a alterações e deverão ser revisados após a definição do fluxo definitivo de autenticação, prevista para 2027.
+
+Os demais critérios permanecem válidos como referência para a avaliação das funcionalidades acadêmicas do aplicativo.
+
+---
 
 ## CA-RF01 — Cadastro de aluno
 
