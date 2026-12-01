@@ -73,3 +73,13 @@ Os padrões de commits podem ser encontrados [aqui](https://github.com/iuricode/
 | Mobile | [Figma](https://www.figma.com/design/QczdQzOlfUyhrT4cHl0oUm/APP-Hor%C3%A1rios---Fatec?node-id=0-1&t=gYre5mf4L9wIoYL2-1) |
 | Disponibilidade | [Figma](https://www.figma.com/design/KgoiXCCLcJuvHXEIiAqXhA/gini-schedule-availability?node-id=4371-1037) |
 | Web | [Figma](https://www.figma.com/design/pxpye92JRAD5Ah1ZEOyaS6/Prot%C3%B3tipo-do-Site-Gerenciador-de-Hor%C3%A1rios-Fatec?node-id=0-1&t=cVGnHTJoDPk1ustt-1) |
+
+
+## Documentação Mobile
+
+O aplicativo Mobile é destinado à consulta e organização das informações acadêmicas por alunos e professores, utilizando os dados disponibilizados pelo GINI.
+
+A documentação do frontend Mobile está organizada na pasta `docs-FrontEnd-Expo` e contempla a visão geral, regras de negócio, requisitos, protótipos, arquitetura, integração com a API e planejamento.
+
+- [Acessar a documentação Mobile](./docs-FrontEnd-Expo/README.md)
+- [Repositório FrontEnd-Expo-Horario](https://github.com/FATEC-AMS-PI-2026/FrontEnd-Expo-Horario)
